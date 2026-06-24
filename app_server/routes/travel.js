@@ -1,6 +1,6 @@
 var express = require('express');
 var router = express.Router();
-const Controller = require('../controllers/travel');
+const controller = require('../controllers/travel');
 
 /* GET travel page. */
 router.get('/', controller.travel);
